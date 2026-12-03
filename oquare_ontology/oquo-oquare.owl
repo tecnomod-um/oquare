@@ -23,7 +23,7 @@
      xmlns:oquo-oquare-qm="https://purl.org/oquo-oquare-qm#">
     <owl:Ontology rdf:about="https://purl.org/oquo-oquare">
         <owl:versionIRI rdf:resource="https://purl.org/oquo-oquare/v2.0.2"/>
-        <owl:imports rdf:resource="https://purl.org/oquo-oquare-qm"/>
+        <owl:imports rdf:resource="https://purl.org/oquo-oquare-qm/v2.0.1"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0001-6233-6384"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0003-0201-3115"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0002-7558-2880"/>
