@@ -2,17 +2,21 @@
 <rdf:RDF xmlns="https://purl.org/oquo#"
      xml:base="https://purl.org/oquo"
      xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:ns="http://www.w3.org/2003/06/sw-vocab-status/ns#"
      xmlns:obo="http://purl.obolibrary.org/obo/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
      xmlns:om-1="http://www.wurvoc.org/vocabularies/om-1.8/"
+     xmlns:prov="http://www.w3.org/ns/prov#"
      xmlns:rdf1="http://www.cropontology.org/rdf/"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:schema="http://schema.org/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:QualityModel="http://purl.org/net/QualityModel#">
     <owl:Ontology rdf:about="https://purl.org/oquo-oquare">
@@ -126,7 +130,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#AncestorsPerClassMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Mean number of direct ancestor per class POnto=∑|SupCi| /∑|Ci| </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Mean number of direct ancestor per class.
+POnto=∑|SupCi| /∑|Ci|; where SupCi are the direct superclasses of the class Ci, and Ci is the i-th class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>POnto</rdf1:acronym>
         <rdfs:label>ancestors per class metric</rdfs:label>
     </owl:Class>
@@ -212,7 +217,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#AnnotationRichnessMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Mean number of annotation properties per class ANOnto=∑|ACi| /∑|Ci|; where Ci is the i-th class in the ontology </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Mean number of annotation properties per class. 
+ANOnto=∑|ACi| /∑|Ci|; where Ci is the i-th class in the ontology, and ACi are the annotation properties (labels and comments) of the class Ci</obo:IAO_0000115>
         <rdf1:acronym>ANOnto</rdf1:acronym>
         <rdfs:comment>Mean number of annotation properties per class.</rdfs:comment>
         <rdfs:label>annotation richness metric</rdfs:label>
@@ -313,7 +319,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#AttributeRichnessMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Number of restrictions of the ontology per classes AROnto=∑|AttCi| / ∑|Ci |; where AttCi, is the set of Attributes of the Ci </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Number of restrictions of the ontology per classes
+AROnto=∑|AttCi| / ∑|Ci |; where AttCi, is the set of Attributes of the Ci, i.e., the object properties whose domain is Ci or one of its superclasses, and Ci is the i-th class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>AROnto</rdf1:acronym>
         <rdfs:comment>Number of restrictions of the ontology per classes.</rdfs:comment>
         <rdfs:label>attribute richness metric</rdfs:label>
@@ -372,7 +379,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#ClassRichnessMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Mean number of individuals per class CROnto=∑| ICi| / ∑|Ci |; where ICi, is the set ofindividuals of the Ci </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Mean number of individuals per class.
+CROnto=∑| ICi| / ∑|Ci |;  where ICi, is the set of individuals of the Ci, and Ci is the i-th class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>CROnto</rdf1:acronym>
         <rdfs:comment>Mean number of individuals per class.</rdfs:comment>
         <rdfs:label>class richness metric</rdfs:label>
@@ -511,7 +519,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#CouplingBetweenObjectsMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Number of related classes. Number of direct ancestor of classes divided by the number of classes minus subclasses of Thing CBOOnto=∑|SupCi|/(∑|Ci| -| RThing|) </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Number of related classes. Number of direct ancestor of classes divided by the number of classes minus subclasses of Thing.
+CBOOnto=∑|SupCi|/(∑|Ci| -| RThing|); where SupCi are the direct superclasses of the class Ci, Ci is the i-th class in the ontology, and RThing are the direct subclasses of Thing, the root class of the ontology</obo:IAO_0000115>
         <rdf1:acronym>CBOOnto</rdf1:acronym>
         <rdfs:comment>Number of related classes. Number of direct ancestor of classes divided by the number of classes minus subclasses of Thing.</rdfs:comment>
         <rdfs:label>coupling between objects metric</rdfs:label>
@@ -612,7 +621,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#DepthOfSubsumptionHierarchyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Length of the largest path from Thing to a leaf class DITOnto=Max (∑D|Ci|), where Ci are the classes and D|Ci| is the length of the path from the i-thleaf class of the ontology to Thing </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Length of the largest path from Thing to a leaf class.
+DITOnto=Max (∑D|Ci|); where Ci are the classes and D|Ci| is the length of the path from the i-th leaf class of the ontology to Thing</obo:IAO_0000115>
         <rdf1:acronym>DITOnto</rdf1:acronym>
         <rdfs:comment>Length of the largest path from Thing to a leaf class.</rdfs:comment>
         <rdfs:label>depth of subsumption hierarchy metric</rdfs:label>
@@ -782,7 +792,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#LackOfCohesionInMethodsMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Semantic and conceptual relatedness of classes. It can be used to measure the separation of responsibilities and independence of components of ontologies LCOMOnto=∑Lenght(path(|C(leaf)i|))/m , where Lenght(path|C(leaf)i|) is the length of the path from the leaf class i to Thing, and m is the total number of paths in the ontology </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Semantic and conceptual relatedness of classes. It can be used to measure the separation of responsibilities and independence of components of ontologies 
+LCOMOnto=∑Length(path(|C(leaf)i|))/m , where Length(path|C(leaf)i|) is the length of the path from the leaf class i to Thing, and m is the total number of paths in the ontology</obo:IAO_0000115>
         <rdf1:acronym>LCOMOnto</rdf1:acronym>
         <rdfs:comment>Semantic and conceptual relatedness of classes.</rdfs:comment>
         <rdfs:label>lack of cohesion in methods metric</rdfs:label>
@@ -834,7 +845,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#NumberOfAncestorClassesMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Mean number of ancestor classes per leaf class. It is the number of direct superclasses per leaf class NACOnto=∑|SupC(Leaf)i|/∑|C(leaf)i)| </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Mean number of ancestor classes per leaf class. It is the number of direct superclasses per leaf class.
+NACOnto=∑|SupC(Leaf)i|/∑|C(leaf)i)|; where SupC(Leaf)i are the direct superclasses of the i-th leaf class, and C(leaf)i is the i-th leaf class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>NACOnto</rdf1:acronym>
         <rdfs:comment>Mean number of ancestor classes per leaf class.</rdfs:comment>
         <rdfs:label>number of ancestor classes metric</rdfs:label>
@@ -927,7 +939,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#NumberOfChildrenClassesMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Number of the direct subclasses divided by the number of classes minus the number of leaf classes NOCOnto=∑|RCi|/(∑|Ci| - ∑|C(leaf)i)|) </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Number of the direct subclasses divided by the number of classes minus the number of leaf classes.
+NOCOnto=∑|RCi|/(∑|Ci| - ∑|C(leaf)i)|); where RCi are the direct subclasses (subclassof relationships) of the class Ci, Ci is the i-th class in the ontology, and C(leaf)i is the i-th leaf class in the ontology.</obo:IAO_0000115>
         <rdf1:acronym>NOCOnto</rdf1:acronym>
         <rdfs:comment>Number of the direct subclasses divided by the number of classes minus the number of leaf classes</rdfs:comment>
         <rdfs:label>number of children classes metric</rdfs:label>
@@ -992,12 +1005,6 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicNegatively"/>
-                <owl:someValuesFrom rdf:resource="https://purl.org/oquo#RecoverabilityCharacteristic"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicNegatively"/>
                 <owl:someValuesFrom rdf:resource="https://purl.org/oquo#AnalysabilityCharacteristic"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -1005,18 +1012,6 @@
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicNegatively"/>
                 <owl:someValuesFrom rdf:resource="https://purl.org/oquo#ChangeabilityCharacteristic"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicPositively"/>
-                <owl:someValuesFrom rdf:resource="https://purl.org/oquo#KnowledgeAcquisitionRepresentationCharacteristic"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicPositively"/>
-                <owl:someValuesFrom rdf:resource="https://purl.org/oquo#KnowledgeReuseCharacteristic"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -1029,6 +1024,12 @@
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicNegatively"/>
                 <owl:someValuesFrom rdf:resource="https://purl.org/oquo#ModificationStabilityCharacteristic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicNegatively"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/oquo#RecoverabilityCharacteristic"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -1051,11 +1052,24 @@
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicPositively"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/oquo#KnowledgeAcquisitionRepresentationCharacteristic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicPositively"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/oquo#KnowledgeReuseCharacteristic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.org/net/QualityModel#hasScale"/>
                 <owl:hasValue rdf:resource="https://purl.org/oquo#NumberOfPropertiesMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Number of properties per class. Mean number of object and data property usages per class NOMOnto=∑| PCi|∕∑|Ci| </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Number of properties per class. Mean number of object and data property usages per class.
+NOMOnto=∑| PCi|∕∑|Ci|; where PCi are the usages of object and data properties in the class Ci, and Ci is the i-th class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>NOMOnto</rdf1:acronym>
         <rdfs:comment>Number of properties per class. Mean number of object and data property usages per class.</rdfs:comment>
         <rdfs:label>number of properties metric</rdfs:label>
@@ -1121,7 +1135,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#PropertiesRichnessMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Number of subclassof relationships divided by the number of subclassof relationships and properties PROnto=∑|RCi| ∕∑(|RCi| + ∑|PCi|)</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Number of subclassof relationships divided by the number of subclassof relationships and properties
+PROnto=∑|RCi| ∕∑(|RCi| + ∑|PCi|);  where PCi are the usages of object and data properties in the class Ci, RCi are the direct subclasses (subclassof relationships) of the class Ci, and Ci is the i-th class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>RROnto</rdf1:acronym>
         <rdfs:comment>Number of subclassof relationships divided by the number of subclassof relationships and properties.</rdfs:comment>
         <rdfs:label>properties richness metric</rdfs:label>
@@ -1222,7 +1237,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#RelationshipRichnessMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Number of usages of object and data properties divided by the number of subclassof relations and properties RROnto=∑|PCi| ∕∑(|RCi| + ∑|PCi|)</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Number of usages of object and data properties divided by the number of subclassof relations and properties
+RROnto=∑|PCi| ∕∑(|RCi| + ∑|PCi|); where RCi are the direct subclasses (subclassof relationships) of the class Ci, PCi are the usages of object and data properties in the class Ci, and Ci is the i-th class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>PROnto</rdf1:acronym>
         <rdfs:comment>Number of usages of object and data properties divided by the number of subclassof relations and properties</rdfs:comment>
         <rdfs:label>relationship richness metric</rdfs:label>
@@ -1302,7 +1318,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#RelationshipsPerClassMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Mean number of subclasses per class INROnto=∑| RCi| /∑|Ci| </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Mean number of subclasses per class
+INROnto=∑| RCi| /∑|Ci|;  where RCi are the direct subclasses (subclassof relationships) of the class Ci, and Ci is the i-th class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>INROnto</rdf1:acronym>
         <rdfs:comment>Mean number of subclasses per class</rdfs:comment>
         <rdfs:label>relationships per class metric</rdfs:label>
@@ -1396,7 +1413,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#ResponseForAClassMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Number of properties that can be directly accessed from the class. number of usages of object and data properties and superclasses divided by the number of classes RFCOnto=(∑|PCi|+∑|SupCi|/(∑|Ci| </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Number of properties that can be directly accessed from the class. number of usages of object and data properties and superclasses divided by the number of classes. 
+RFCOnto=(∑|PCi|+∑|SupCi|)/(∑|Ci|; where PCi are the usages of object and data properties in the class Ci, SupCi are the direct superclasses of the class Ci,  and Ci is the i-th class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>RFCOnto</rdf1:acronym>
         <rdfs:comment>Number of properties that can be directly accessed from the class.</rdfs:comment>
         <rdfs:label>response for a class metric</rdfs:label>
@@ -1455,7 +1473,9 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#Tangledness2MetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Mean number of direct ancestor of classes with more than 1 direct ancestor. TMOnto2=∑|SUP(CDP)i|/∑|CDPi|; where Ci is the i-th class in the ontology and SUP(CDP)i is the supperclass of the thei-th class in the ontology with more than one direct parent </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Mean number of direct ancestor of classes with more than 1 direct ancestor.
+TMOnto2=∑|SUP(CDP)i|/∑|CDPi|; where Ci is the i-th class in the ontology and SUP(CDP)i is the superclass of the the i-th class in the ontology with more than one direct parent, and CDPi is the i-th class in the
+ontology with more than one direct parent</obo:IAO_0000115>
         <rdf1:acronym>TMOnto2</rdf1:acronym>
         <rdfs:comment>Mean number of direct ancestor of classes with more than 1 direct ancestor.</rdfs:comment>
         <rdfs:label>tangledness 2 metric</rdfs:label>
@@ -1514,7 +1534,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#TanglednessMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Mean number of classes with more than 1 direct ancestor TMOnto=∑|C(DP)i|/∑|Ci|-1; where Ci is the i-th class in the ontology and C(DP)i is thei-th class in the ontology with more than one direct parent </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Mean number of classes with more than 1 direct ancestor.
+TMOnto=∑|C(DP)i|/∑|Ci|-1; where Ci is the i-th class in the ontology and C(DP)i is the i-th class in the ontology with more than one direct parent</obo:IAO_0000115>
         <rdf1:acronym>TMOnto</rdf1:acronym>
         <rdfs:comment>Mean number of classes with more than 1 direct ancestor</rdfs:comment>
         <rdfs:label>tangledness metric</rdfs:label>
@@ -1622,7 +1643,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo#WeightMethodPerClass2MetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Mean number of path from Thing to a leaf class per leaf class WMCOnto2=∑path(|C(leaf)i|)/∑|C(leaf)i| , where path|C(leaf)i| is the number of the path from the leaf class i to Thing </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Mean number of path from Thing to a leaf class per leaf class
+WMCOnto2=∑path(|C(leaf)i|)/∑|C(leaf)i|; where path|C(leaf)i| is the number of the path from the leaf class i to Thing, and C(leaf)i is the i-th leaf class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>WMCOnto2</rdf1:acronym>
         <rdfs:comment>Mean number of path from Thing to a leaf class per leaf class.</rdfs:comment>
         <rdfs:label>weight method per class 2 metric</rdfs:label>
@@ -1634,24 +1656,6 @@
 
     <owl:Class rdf:about="https://purl.org/oquo#WeightMethodPerClassMetric">
         <rdfs:subClassOf rdf:resource="http://purl.org/net/QualityModel#DerivedMeasure"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicPositively"/>
-                <owl:allValuesFrom>
-                    <owl:Class>
-                        <owl:unionOf rdf:parseType="Collection">
-                            <rdf:Description rdf:about="https://purl.org/oquo#AnalysabilityCharacteristic"/>
-                            <rdf:Description rdf:about="https://purl.org/oquo#ChangeabilityCharacteristic"/>
-                            <rdf:Description rdf:about="https://purl.org/oquo#LearnabilityCharacteristic"/>
-                            <rdf:Description rdf:about="https://purl.org/oquo#ModificationStabilityCharacteristic"/>
-                            <rdf:Description rdf:about="https://purl.org/oquo#RecoverabilityCharacteristic"/>
-                            <rdf:Description rdf:about="https://purl.org/oquo#ReusabilityCharacteristic"/>
-                            <rdf:Description rdf:about="https://purl.org/oquo#TestabilityCharacteristic"/>
-                        </owl:unionOf>
-                    </owl:Class>
-                </owl:allValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.org/net/QualityModel#hasScale"/>
@@ -1666,12 +1670,6 @@
                         </owl:intersectionOf>
                     </owl:Class>
                 </owl:someValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicPositively"/>
-                <owl:someValuesFrom rdf:resource="https://purl.org/oquo#RecoverabilityCharacteristic"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -1701,6 +1699,12 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicPositively"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/oquo#RecoverabilityCharacteristic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicPositively"/>
                 <owl:someValuesFrom rdf:resource="https://purl.org/oquo#ReusabilityCharacteristic"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -1712,11 +1716,30 @@
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/oquo#measuresCharacteristicPositively"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://purl.org/oquo#AnalysabilityCharacteristic"/>
+                            <rdf:Description rdf:about="https://purl.org/oquo#ChangeabilityCharacteristic"/>
+                            <rdf:Description rdf:about="https://purl.org/oquo#LearnabilityCharacteristic"/>
+                            <rdf:Description rdf:about="https://purl.org/oquo#ModificationStabilityCharacteristic"/>
+                            <rdf:Description rdf:about="https://purl.org/oquo#RecoverabilityCharacteristic"/>
+                            <rdf:Description rdf:about="https://purl.org/oquo#ReusabilityCharacteristic"/>
+                            <rdf:Description rdf:about="https://purl.org/oquo#TestabilityCharacteristic"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.org/net/QualityModel#hasScale"/>
                 <owl:hasValue rdf:resource="https://purl.org/oquo#WeightMethodPerClassMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">Mean length of the path from Thing to a leaf class WMCOnto=∑Lenght(path(|C(leaf)i|))/∑|C(leaf)i|, where Lenght(path|C(leaf)i|) is the length of the path from the leaf class i to Thing </obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Mean length of the path from Thing to a leaf class
+WMCOnto=∑Length(path(|C(leaf)i|))/∑|C(leaf)i|; where Length(path|C(leaf)i|) is the length of the path from the leaf class i to Thing, and C(leaf)i is the i-th leaf class in the ontology</obo:IAO_0000115>
         <rdf1:acronym>WMCOnto</rdf1:acronym>
         <rdfs:comment>Mean length of the path from Thing to a leaf class.</rdfs:comment>
         <rdfs:label>weight method per class metric</rdfs:label>
