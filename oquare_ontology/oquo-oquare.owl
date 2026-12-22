@@ -20,8 +20,10 @@
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:QualityModel="http://purl.org/net/QualityModel#">
     <owl:Ontology rdf:about="https://purl.org/oquo-oquare">
-        <owl:versionIRI rdf:resource="https://purl.org/oquo-oquare/v1.0.0"/>
+        <owl:versionIRI rdf:resource="https://purl.org/oquo-oquare/v1.0.1"/>
         <owl:imports rdf:resource="https://purl.org/oquo-oquare-qm/v1.0.0"/>
+        <owl:priorVersion>https://purl.org/oquo-oquare/v1.0.0</owl:priorVersion>
+        <owl:versionInfo>1.0.1</owl:versionInfo>
     </owl:Ontology>
     
 
